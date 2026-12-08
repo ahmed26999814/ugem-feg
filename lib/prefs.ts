@@ -3,9 +3,9 @@ export const DEV_WHATSAPP = "+22244881891";
 
 export const UGEM_CONTACTS = {
   facebook: "https://www.facebook.com/UGEMFEG",
-  mediaPhone: "+22231682774",
-  presidentPhone: "+22248539265",
-  whatsapp: "+22231682774",
+  mediaPhone: "+22236261930",
+  presidentPhone: "+22234285308",
+  whatsapp: "+22236261930",
 };
 
 export const WHATSAPP_GROUPS = [
