@@ -28,6 +28,13 @@ type CardItem = {
 };
 
 const cards: CardItem[] = [
+  {
+    title: { ar: "انتسب الآن", fr: "Adhérer maintenant" },
+    desc: { ar: "انضم إلى الاتحاد العام للطلاب الموريتانيين", fr: "Rejoignez l'Union Générale des Étudiants Mauritaniens" },
+    href: "https://ugem-members.vercel.app/join",
+    icon: UserPlus,
+    gradient: "from-yellow-400 via-amber-500 to-emerald-600",
+  },
   { titleKey: "nav.home", desc: { ar: "الواجهة الرئيسية", fr: "Page principale" }, href: "/", icon: House, gradient: "from-emerald-700 to-teal-500" },
   { titleKey: "nav.annonces", desc: { ar: "آخر الأخبار الرسمية", fr: "Actualités officielles" }, href: "/annonces", icon: BellRing, gradient: "from-amber-700 to-yellow-600" },
   { titleKey: "nav.archive", desc: { ar: "ملفات ومحاضرات PDF", fr: "Fichiers et supports PDF" }, href: "/archive", icon: FolderArchive, gradient: "from-sky-700 to-cyan-500" },
@@ -101,6 +108,8 @@ export default function HomeCards() {
             <motion.div key={card.href} variants={item}>
               <Link
                 href={card.href}
+                target={card.href.startsWith("https://") ? "_blank" : undefined}
+                rel={card.href.startsWith("https://") ? "noreferrer" : undefined}
                 aria-disabled={isLocked}
                 onClick={(event) => {
                   if (isLocked) event.preventDefault();
