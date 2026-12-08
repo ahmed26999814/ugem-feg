@@ -41,7 +41,7 @@ const office = [
   "أحمد بهاه — العلاقات الخارجية",
   "النزهة عبدالله محم — مسؤولة اللجنة الفنية",
   "أعل الشيخ — الخدمات الجامعية",
-  "عبد الرحمن دهب صو — الثقافة والرياضة، وبقية المنصب غير واضحة",
+  "عبد الرحمن دهب صو — الثقافة والرياضة، والطلبة الأجانب",
 ];
 
 type TeamView = "leaders" | "officials";
@@ -265,6 +265,13 @@ export default function UgemPage() {
                   className="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-bold hover:bg-yellow-50 dark:border-slate-700 dark:bg-slate-900"
                 >
                   رئيسة القسم: +222 34 28 53 08
+                  <Phone size={16} />
+                </a>
+                <a
+                  href="tel:+22231678785"
+                  className="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-bold hover:bg-yellow-50 dark:border-slate-700 dark:bg-slate-900"
+                >
+                  مسؤول الشؤون الطلابية: +222 31 67 87 85
                   <Phone size={16} />
                 </a>
                 <a
