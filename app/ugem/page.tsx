@@ -13,6 +13,7 @@ import {
   Users2,
 } from "lucide-react";
 import { cardIn, fadeUp, staggerContainer } from "@/components/motion/variants";
+import { UGEM_CONTACTS } from "@/lib/prefs";
 
 const missionItems = [
   "الدفاع عن الحقوق الأكاديمية والاجتماعية للطلاب",
@@ -26,21 +27,21 @@ const missionItems = [
 ];
 
 const leadership = [
-  "محمد شعثه بابينه — الرئيس",
-  "محمد الشيكر — النائب الأول",
-  "موني محمد يسلم — النائب الثاني",
+  "ميثة اسليمان — الرئيسة",
+  "ميثة عبدالله همم — النائب الأول",
+  "الشيخ الديه بلخير — النائب الثاني",
 ];
 
 const office = [
-  "أحمد يالي — مسؤول الشؤون الطلابية",
-  "المصطفى عبدالله مادي — مسؤول الإعلام",
-  "محمد لمين — مسؤول الثقافة والرياضة والطلبة الأجانب",
-  "توت يعقوب — مسؤولة المالية والتنظيم",
-  "السالكة الجوالي — مسؤولة الانتساب والتكوين والتحسيس",
-  "بينة عبد الدائم — مسؤولة النساء",
-  "أسماء محمد لمين — مسؤولة الخلية التقنية",
-  "أحمد الباه — مسؤول الخدمات الجامعية والعمل التطوعي",
-  "عيشة سليمان — مسؤولة العلاقات الخارجية",
+  "ملاك زيدان التاجم — مسؤولة الإعلام",
+  "توتو يعقوب — مسؤولة الانتساب والتكوين والتعبئة والتحسيس",
+  "هالة عبدالله الكنتي — مسؤولة النساء",
+  "خديجة الشيخ — مسؤولة المالية والتنظيم",
+  "محمد سيدي بايه — مسؤول الشؤون الطلابية",
+  "أمل الشيخ — مسؤولة الخدمات الجامعية",
+  "عبد الرحمن دحب مو — مسؤول الثقافة والرياضة والطلبة الأجانب",
+  "الزهرة عبدالله همم — مسؤولة الخلية التقنية",
+  "أحمد باها — مسؤول العلاقات الخارجية",
 ];
 
 type TeamView = "leaders" | "officials";
@@ -253,17 +254,17 @@ export default function UgemPage() {
                   <Facebook size={16} />
                 </a>
                 <a
-                  href="tel:+22231682774"
+                  href={`tel:${UGEM_CONTACTS.mediaPhone}`}
                   className="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-bold hover:bg-yellow-50 dark:border-slate-700 dark:bg-slate-900"
                 >
-                  مسؤول الإعلام: +222 31 68 27 74
+                  مسؤولة الإعلام: +222 36 26 19 30
                   <Phone size={16} />
                 </a>
                 <a
-                  href="tel:+22248539265"
+                  href={`tel:${UGEM_CONTACTS.presidentPhone}`}
                   className="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-bold hover:bg-yellow-50 dark:border-slate-700 dark:bg-slate-900"
                 >
-                  رئيس القسم: +222 48 53 92 65
+                  رئيسة القسم: +222 34 28 53 08
                   <Phone size={16} />
                 </a>
                 <a
