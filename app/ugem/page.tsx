@@ -268,11 +268,13 @@ export default function UgemPage() {
                   <Phone size={16} />
                 </a>
                 <a
-                  href="tel:+22231678785"
+                  href="https://wa.me/22231678785"
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-bold hover:bg-yellow-50 dark:border-slate-700 dark:bg-slate-900"
                 >
-                  مسؤول الشؤون الطلابية: +222 31 67 87 85
-                  <Phone size={16} />
+                  التواصل مع مسؤول الشؤون الطلابية عبر واتساب
+                  <MessageCircle size={16} />
                 </a>
                 <a
                   href="/groupes"
