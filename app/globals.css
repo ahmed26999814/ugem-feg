@@ -2370,3 +2370,137 @@ html:not(.dark) .text-slate-700 {
     font-size: 16px;
   }
 }
+
+
+/* =========================================
+   UGEM LIGHT THEME — readable, clean contrast
+   ========================================= */
+:root:not(.dark) body {
+  background: #f4f7f5;
+  color: #172033;
+}
+
+:root:not(.dark) .section-card {
+  border-color: #e1e8e3;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.055);
+}
+
+:root:not(.dark) .section-card::after {
+  background: linear-gradient(90deg, transparent, rgba(202, 158, 25, 0.72), rgba(22, 128, 76, 0.72), transparent);
+}
+
+:root:not(.dark) .section-card:hover {
+  border-color: #cbdccf;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.085);
+}
+
+:root:not(.dark) .home-card {
+  color: #142238;
+  border-color: rgba(20, 34, 56, 0.10);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.09);
+}
+
+:root:not(.dark) .home-card .card-spot {
+  background: radial-gradient(circle at var(--sx, 50%) var(--sy, 50%), rgba(255, 255, 255, 0.48), transparent 48%);
+}
+
+:root:not(.dark) .home-card-title {
+  color: #142238;
+  text-shadow: none;
+}
+
+:root:not(.dark) .home-card-subtitle {
+  color: #34445b;
+  text-shadow: none;
+}
+
+:root:not(.dark) .home-card-icon {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.62);
+  background: linear-gradient(145deg, #087f5b, #16a36a);
+  box-shadow: 0 8px 18px rgba(8, 127, 91, 0.20);
+}
+
+:root:not(.dark) .app-card {
+  border-color: #d8e7dc;
+  background: linear-gradient(135deg, #ffffff 0%, #f7fbf8 100%);
+  color: #172033;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.065);
+}
+
+:root:not(.dark) .app-card-title {
+  color: #172033;
+  font-weight: 900;
+}
+
+:root:not(.dark) .app-card-subtitle {
+  color: #58677a;
+}
+
+:root:not(.dark) .app-card-pill {
+  color: #176342;
+  background: #e8f5ed;
+  border: 1px solid #cce8d7;
+}
+
+:root:not(.dark) .app-phone-panel::before {
+  background: #d9e2dd;
+}
+
+:root:not(.dark) .ui-muted {
+  color: #526174;
+}
+
+:root:not(.dark) .text-soft-bg {
+  color: #64748b;
+}
+
+:root:not(.dark) .new-student-faq {
+  border-color: #e0e8e2;
+  background: #f8fbf9;
+  color: #172033;
+}
+
+:root:not(.dark) .new-student-quick-link {
+  border-color: #cfe4d6;
+  background: linear-gradient(135deg, #f0faf3, #ffffff);
+  color: #075c3e;
+}
+
+/* Review level selector: selected and unselected states stay readable */
+:root:not(.dark) .app-phone-panel button.bg-emerald-600 {
+  border-color: #087f5b !important;
+  background: #087f5b !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 14px rgba(8, 127, 91, 0.18);
+}
+
+/* WhatsApp group accordions and links */
+:root:not(.dark) .app-phone-panel button.bg-emerald-100 {
+  border: 1px solid #b8dfc8;
+  background: #e8f5ed !important;
+  color: #075c3e !important;
+}
+
+:root:not(.dark) .app-phone-panel button.bg-slate-100\/80 {
+  border: 1px solid #e0e7e2;
+  background: #f7faf8 !important;
+  color: #263449 !important;
+}
+
+:root:not(.dark) .app-phone-panel a.border-emerald-200 {
+  border-color: #cce5d5;
+  background: #ffffff;
+  color: #172033;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.035);
+}
+
+:root:not(.dark) .app-phone-panel a.border-emerald-200:hover {
+  background: #f0faf3;
+  border-color: #8dc9a5;
+}
+
+:root:not(.dark) .app-phone-panel a.border-emerald-200 span:last-child {
+  color: #087f5b;
+}
