@@ -2504,3 +2504,108 @@ html:not(.dark) .text-slate-700 {
 :root:not(.dark) .app-phone-panel a.border-emerald-200 span:last-child {
   color: #087f5b;
 }
+
+
+/* Final light-mode contrast fixes for sections using utility colors */
+html:not(.dark) .home-card .mb-2.inline-flex {
+  color: #173b2c !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(23, 59, 44, 0.14) !important;
+  text-shadow: none !important;
+}
+
+html:not(.dark) .app-hero-icon {
+  color: #ffffff;
+}
+
+html:not(.dark) .app-hero-specialites,
+html:not(.dark) .app-groups-head,
+html:not(.dark) .app-hero-archive,
+html:not(.dark) .app-hero-timetables,
+html:not(.dark) .app-hero-annonces {
+  color: #172033;
+}
+
+html:not(.dark) .app-hero-specialites .ui-muted,
+html:not(.dark) .app-groups-head .ui-muted,
+html:not(.dark) .app-hero-archive .ui-muted,
+html:not(.dark) .app-hero-timetables .ui-muted,
+html:not(.dark) .app-hero-annonces .ui-muted {
+  color: #46566a !important;
+}
+
+html:not(.dark) .section-card .text-emerald-500,
+html:not(.dark) .section-card .text-emerald-600,
+html:not(.dark) .section-card .text-emerald-700,
+html:not(.dark) .section-card .text-sky-500,
+html:not(.dark) .section-card .text-violet-500 {
+  color: #176342;
+}
+
+html:not(.dark) .section-card .text-soft-bg {
+  color: #475569 !important;
+  background: #f2f7f3;
+  border: 1px solid #e0e9e2;
+}
+
+html:not(.dark) .section-card .bg-amber-50\/70 {
+  background-color: #fff9e8;
+  border-color: #ead9a7;
+}
+
+html:not(.dark) .section-card .bg-cyan-50\/70 {
+  background-color: #eefaff;
+  border-color: #c7e5ee;
+}
+
+html:not(.dark) .section-card .bg-slate-100\/80 {
+  color: #263449;
+  background-color: #f3f6f4;
+}
+
+html:not(.dark) .section-card button.bg-emerald-500,
+html:not(.dark) .section-card button.bg-sky-500,
+html:not(.dark) .section-card button.bg-violet-500 {
+  color: #ffffff !important;
+}
+
+html:not(.dark) .section-card button.bg-emerald-500 {
+  background-color: #087f5b !important;
+}
+
+html:not(.dark) .section-card button.bg-sky-500 {
+  background-color: #0369a1 !important;
+}
+
+html:not(.dark) .section-card button.bg-violet-500 {
+  background-color: #6d28d9 !important;
+}
+
+html:not(.dark) .section-card button.bg-emerald-500:hover {
+  background-color: #066548 !important;
+}
+
+html:not(.dark) .section-card button.bg-sky-500:hover {
+  background-color: #075985 !important;
+}
+
+html:not(.dark) .section-card button.bg-violet-500:hover {
+  background-color: #5b21b6 !important;
+}
+
+html:not(.dark) .section-card .bg-emerald-100 {
+  color: #075c3e;
+}
+
+html:not(.dark) .section-card .bg-sky-100 {
+  color: #075985;
+}
+
+html:not(.dark) .section-card .bg-violet-100 {
+  color: #5b21b6;
+}
+
+html:not(.dark) .page-shell .border-dashed {
+  color: #526174;
+  border-color: #cbd5e1;
+}
