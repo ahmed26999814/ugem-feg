@@ -254,18 +254,22 @@ export default function UgemPage() {
                   <Facebook size={16} />
                 </a>
                 <a
-                  href={`tel:${UGEM_CONTACTS.mediaPhone}`}
+                  href="https://wa.me/22236261930"
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-bold hover:bg-yellow-50 dark:border-slate-700 dark:bg-slate-900"
                 >
-                  مسؤولة الإعلام: +222 36 26 19 30
-                  <Phone size={16} />
+                  التواصل مع مسؤولة الإعلام عبر واتساب
+                  <MessageCircle size={16} />
                 </a>
                 <a
-                  href={`tel:${UGEM_CONTACTS.presidentPhone}`}
+                  href="https://wa.me/22234285308"
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-bold hover:bg-yellow-50 dark:border-slate-700 dark:bg-slate-900"
                 >
-                  رئيسة القسم: +222 34 28 53 08
-                  <Phone size={16} />
+                  التواصل مع رئيسة القسم عبر واتساب
+                  <MessageCircle size={16} />
                 </a>
                 <a
                   href="https://wa.me/22231678785"
